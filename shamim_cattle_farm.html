@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shamim Cattle Farm</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,"Noto Sans Bengali",sans-serif;line-height:1.7;background:#f7faf7;color:#17351f}
+header{background:#14532d;color:white;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:24px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px}
+.hero{padding:75px 7%;background:linear-gradient(135deg,#dcfce7,#f0fdf4);text-align:center}
+.hero h1{font-size:42px;margin-bottom:12px}
+.hero p{font-size:19px;max-width:700px;margin:auto}
+.btn{display:inline-block;margin-top:24px;background:#16a34a;color:white;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:bold}
+section{padding:55px 7%;max-width:1200px;margin:auto}
+.title{text-align:center;font-size:30px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:white;border-radius:16px;padding:22px;box-shadow:0 5px 18px #00000012}
+.cow{height:170px;border-radius:12px;overflow:hidden;background:#e5e7eb;margin-bottom:15px}
+.cow img{width:100%;height:100%;object-fit:cover;display:block}
+.price{color:#15803d;font-size:21px;font-weight:bold}
+.about{background:#14532d;color:white;max-width:none}
+.about-inner{max-width:1200px;margin:auto}
+.contact{text-align:center}
+footer{background:#0f2f1a;color:white;text-align:center;padding:20px}
+@media(max-width:700px){header{display:block;text-align:center}nav{margin-top:10px}nav a{margin:0 6px;font-size:14px}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🐄 Shamim Cattle Farm</div>
+  <nav>
+    <a href="#home">হোম</a>
+    <a href="#cows">গরু</a>
+    <a href="#about">আমাদের খামার</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>বিশ্বাসের সাথে গরু কিনুন 🐄</h1>
+  <p>Shamim Cattle Farm — স্বাস্থ্যকর ও যত্নে লালন-পালন করা গরুর বিশ্বস্ত ঠিকানা।</p>
+  <a class="btn" href="#cows">গরু দেখুন</a>
+</div>
+
+<section id="cows">
+  <h2 class="title">আমাদের গরু</h2>
+  <p style="text-align:center;margin:-15px 0 25px;color:#5b6b60">এগুলো নমুনা ছবি। পরে তোমার নিজের গরুর ছবি দিলে সেগুলো বসিয়ে দেব।</p>
+  <div class="cards">
+    <div class="card">
+      <div class="cow"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cow_standing_on_grass_field_in_Dhaka,_Bangladesh.jpg" alt="গরু"></div>
+      <h3>ষাঁড় গরু — ১</h3>
+      <p>ওজন: ১৫০ কেজি</p>
+      <p class="price">৳ ১,২০,০০০</p>
+      <a class="btn" href="#contact">যোগাযোগ করুন</a>
+    </div>
+    <div class="card">
+      <div class="cow"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cow_and_Calf.jpg" alt="গরু ও বাছুর"></div>
+      <h3>ষাঁড় গরু — ২</h3>
+      <p>ওজন: ১৮০ কেজি</p>
+      <p class="price">৳ ১,৪৫,০০০</p>
+      <a class="btn" href="#contact">যোগাযোগ করুন</a>
+    </div>
+    <div class="card">
+      <div class="cow"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Close-up_of_a_cow_(53584280540).jpg" alt="গরুর ছবি"></div>
+      <h3>ষাঁড় গরু — ৩</h3>
+      <p>ওজন: ২০০ কেজি</p>
+      <p class="price">৳ ১,৬০,০০০</p>
+      <a class="btn" href="#contact">যোগাযোগ করুন</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-inner">
+    <h2 class="title">আমাদের খামার</h2>
+    <p>আমাদের খামারে গরুর খাবার, পরিচর্যা ও স্বাস্থ্যকে বিশেষ গুরুত্ব দেওয়া হয়। পরিষ্কার-পরিচ্ছন্ন পরিবেশে গরু লালন-পালন করা হয়। ক্রেতারা চাইলে খামারে এসে গরু দেখে পছন্দ করতে পারবেন।</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="title">যোগাযোগ করুন</h2>
+  <p>📞 ফোন: 01996565843</p>
+  <p>📱 WhatsApp: 01996565843</p>
+  <p>📍 ঠিকানা: গ্রাম: আন্দুলবাড়ীয়া, থানা: জীবননগর, জেলা: চুয়াডাঙ্গা</p>
+  <a class="btn" href="tel:01996565843">এখনই ফোন করুন</a>
+</section>
+
+<footer>
+  © 2026 Shamim Cattle Farm — সর্বস্বত্ব সংরক্ষিত
+</footer>
+
+</body>
+</html>
